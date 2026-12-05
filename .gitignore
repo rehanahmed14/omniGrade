@@ -1,0 +1,26 @@
+# Secrets & Environment
+.env
+.env.local
+.env.*.local
+
+# Python / Phase 0
+phase0-eval/.venv/
+phase0-eval/__pycache__/
+phase0-eval/**/__pycache__/
+phase0-eval/.pytest_cache/
+phase0-eval/results/
+
+# Java / Backend (Phase 1+)
+backend/target/
+backend/data/
+backend/storage/
+*.mv.db
+
+# Node / Frontend (Phase 1+)
+frontend/node_modules/
+frontend/dist/
+frontend/.next/
+
+# Misc
+.pytest_cache/
+storage/

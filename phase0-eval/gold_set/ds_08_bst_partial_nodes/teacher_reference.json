@@ -1,0 +1,42 @@
+{
+  "sample_id": "ds_08_bst_partial_nodes",
+  "is_synthetic_demo": true,
+  "sample_category": "partial_credit",
+  "expected_manual_review": false,
+  "expected_flags": [],
+  "visual_ground_truth": [
+    "Root 20",
+    "Left 10",
+    "Right 40",
+    "40->30",
+    "40->50"
+  ],
+  "criterion_scores": [
+    {
+      "criterion_id": "c1",
+      "awarded_marks": 2,
+      "notes": "Starter reference (partial_credit)"
+    },
+    {
+      "criterion_id": "c2",
+      "awarded_marks": 1,
+      "notes": "Starter reference (partial_credit)"
+    },
+    {
+      "criterion_id": "c3",
+      "awarded_marks": 1,
+      "notes": "Starter reference (partial_credit)"
+    },
+    {
+      "criterion_id": "c4",
+      "awarded_marks": 1,
+      "notes": "Starter reference (partial_credit)"
+    },
+    {
+      "criterion_id": "c5",
+      "awarded_marks": 0,
+      "notes": "Starter reference (partial_credit)"
+    }
+  ],
+  "total_marks": 5
+}

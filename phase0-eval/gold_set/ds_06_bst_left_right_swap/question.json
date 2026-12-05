@@ -1,0 +1,14 @@
+{
+  "question_id": "q_ds_06_bst_left_right_swap",
+  "domain": "DATA_STRUCTURES",
+  "title": "AVL / BST Tree Construction",
+  "description": "Construct a balanced AVL tree by inserting keys 10, 20, 30, 40, 50 and show balance factors.",
+  "maximum_marks": 10,
+  "expected_concepts": [
+    "BST property",
+    "Balance factors",
+    "RR/LL rotations",
+    "Final balanced tree"
+  ],
+  "reference_answer": "Root 20 with left 10, right 40 (children 30, 50)."
+}

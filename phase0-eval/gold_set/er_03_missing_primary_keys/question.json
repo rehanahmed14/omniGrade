@@ -1,0 +1,14 @@
+{
+  "question_id": "q_er_03_missing_primary_keys",
+  "domain": "ER_DIAGRAM",
+  "title": "University / Domain ER Diagram",
+  "description": "Draw an ER diagram showing entities, attributes, primary/foreign keys, relationships, and cardinalities.",
+  "maximum_marks": 10,
+  "expected_concepts": [
+    "Entities",
+    "Attributes & PK/FK",
+    "Relationships",
+    "Cardinality (1:N / M:N)"
+  ],
+  "reference_answer": "Student(PK student_id, name) enrolls in (M:N) Course(PK course_id, title)."
+}

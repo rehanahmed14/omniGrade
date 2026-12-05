@@ -1,0 +1,36 @@
+{
+  "sample_id": "er_09_ecommerce_many_to_many",
+  "is_synthetic_demo": true,
+  "sample_category": "clear_digital",
+  "expected_manual_review": false,
+  "expected_flags": [],
+  "visual_ground_truth": [
+    "Entity Student",
+    "Entity Course",
+    "Relationship Enrolls",
+    "Cardinality M:N"
+  ],
+  "criterion_scores": [
+    {
+      "criterion_id": "c1",
+      "awarded_marks": 3,
+      "notes": "Starter reference (clear_digital)"
+    },
+    {
+      "criterion_id": "c2",
+      "awarded_marks": 3,
+      "notes": "Starter reference (clear_digital)"
+    },
+    {
+      "criterion_id": "c3",
+      "awarded_marks": 2,
+      "notes": "Starter reference (clear_digital)"
+    },
+    {
+      "criterion_id": "c4",
+      "awarded_marks": 2,
+      "notes": "Starter reference (clear_digital)"
+    }
+  ],
+  "total_marks": 10
+}

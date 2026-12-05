@@ -1,0 +1,30 @@
+{
+  "rubric_id": "rub_er_03_missing_primary_keys",
+  "version": 1,
+  "criteria": [
+    {
+      "criterion_id": "c1",
+      "name": "Entities",
+      "description": "All required entities present",
+      "maximum_marks": 3
+    },
+    {
+      "criterion_id": "c2",
+      "name": "Attributes & Keys",
+      "description": "Attributes and PK/FK marked",
+      "maximum_marks": 3
+    },
+    {
+      "criterion_id": "c3",
+      "name": "Cardinality",
+      "description": "Correct 1:1 / 1:N / M:N notation",
+      "maximum_marks": 2
+    },
+    {
+      "criterion_id": "c4",
+      "name": "Consistency",
+      "description": "Coherent relationship naming and links",
+      "maximum_marks": 2
+    }
+  ]
+}

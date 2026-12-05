@@ -1,0 +1,36 @@
+{
+  "rubric_id": "rub_ds_08_bst_partial_nodes",
+  "version": 1,
+  "criteria": [
+    {
+      "criterion_id": "c1",
+      "name": "Node insertion",
+      "description": "Correct BST insertion order",
+      "maximum_marks": 3
+    },
+    {
+      "criterion_id": "c2",
+      "name": "Tree structure",
+      "description": "Valid parent-child & left/right links",
+      "maximum_marks": 2
+    },
+    {
+      "criterion_id": "c3",
+      "name": "Balance factors",
+      "description": "Accurate BF annotations",
+      "maximum_marks": 2
+    },
+    {
+      "criterion_id": "c4",
+      "name": "Rotation correctness",
+      "description": "Correct RR/LL/LR/RL rotation",
+      "maximum_marks": 2
+    },
+    {
+      "criterion_id": "c5",
+      "name": "Final balanced tree",
+      "description": "All nodes satisfy |BF| <= 1",
+      "maximum_marks": 1
+    }
+  ]
+}

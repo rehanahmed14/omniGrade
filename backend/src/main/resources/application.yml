@@ -1,0 +1,45 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: omnigrade-backend
+  profiles:
+    default: dev
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/omnigrade}
+    username: ${DATABASE_USER:omnigrade}
+    password: ${DATABASE_PASSWORD:change_me}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  servlet:
+    multipart:
+      max-file-size: 15MB
+      max-request-size: 50MB
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+
+omnigrade:
+  jwt:
+    secret: ${JWT_SECRET:omnigrade-dev-secret-key-at-least-32-bytes-long-for-hs256}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  cors:
+    allowed-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:*,http://127.0.0.1:*}
+  storage:
+    local-path: ${LOCAL_STORAGE_PATH:./storage/uploads}
+    max-file-size-mb: ${MAX_UPLOAD_FILE_SIZE_MB:10}
+  ai:
+    provider: ${AI_PROVIDER:gemini}
+    model: ${AI_MODEL:gemini-3.5-flash-lite}
+    gemini-api-key: ${GEMINI_API_KEY:}
+    manual-review-confidence-threshold: ${MANUAL_REVIEW_CONFIDENCE_THRESHOLD:0.70}
+  defense:
+    window-days: ${DEFENSE_WINDOW_DAYS:7}
+    max-student-messages: ${DEFENSE_MAX_STUDENT_MESSAGES:5}
+  supabase:
+    url: ${SUPABASE_URL:}
+    anon-key: ${SUPABASE_ANON_KEY:}
+    jwt-secret: ${SUPABASE_JWT_SECRET:}

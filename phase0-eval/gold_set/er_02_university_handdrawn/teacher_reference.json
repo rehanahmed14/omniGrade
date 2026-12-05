@@ -1,0 +1,36 @@
+{
+  "sample_id": "er_02_university_handdrawn",
+  "is_synthetic_demo": true,
+  "sample_category": "hand_drawn_neat",
+  "expected_manual_review": false,
+  "expected_flags": [],
+  "visual_ground_truth": [
+    "Entity Student",
+    "Entity Course",
+    "Relationship Enrolls",
+    "Cardinality M:N"
+  ],
+  "criterion_scores": [
+    {
+      "criterion_id": "c1",
+      "awarded_marks": 3,
+      "notes": "Starter reference (hand_drawn_neat)"
+    },
+    {
+      "criterion_id": "c2",
+      "awarded_marks": 3,
+      "notes": "Starter reference (hand_drawn_neat)"
+    },
+    {
+      "criterion_id": "c3",
+      "awarded_marks": 2,
+      "notes": "Starter reference (hand_drawn_neat)"
+    },
+    {
+      "criterion_id": "c4",
+      "awarded_marks": 2,
+      "notes": "Starter reference (hand_drawn_neat)"
+    }
+  ],
+  "total_marks": 10
+}
